@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Copy Clean URL",
+  "version": "1.0",
+  "description": "Copy current page URL without playlist parameters",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "Copy Clean URL"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
